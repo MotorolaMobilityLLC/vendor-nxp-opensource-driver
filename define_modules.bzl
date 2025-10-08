@@ -42,6 +42,14 @@ def define_modules(target, variant):
             "//vendor/qcom/opensource/securemsm-kernel:{}_smcinvoke_dlkm".format(tv),
         ]
 
+    if target == "art":
+        copts.append("-DCONFIG_NFC_BOB1")
+        #copts.append("-DNFC_SECURE_PERIPHERAL_ENABLED")
+        #deps += [
+        #    "//vendor/qcom/opensource/securemsm-kernel:smcinvoke_kernel_headers",
+        #    "//vendor/qcom/opensource/securemsm-kernel:{}_smcinvoke_dlkm".format(tv),
+        #]
+
     ddk_module(
         name = "{}_nxp-nci".format(tv),
         out = "nxp-nci.ko",
