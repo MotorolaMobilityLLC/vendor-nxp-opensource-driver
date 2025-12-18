@@ -43,7 +43,7 @@ def define_modules(target, variant):
             "//vendor/qcom/opensource/securemsm-kernel:{}_smcinvoke_dlkm".format(tv),
         ]
 
-    if target == "art":
+    if target == "art" or target == "art16k":
         copts.append("-DCONFIG_NFC_BOB1")
         #copts.append("-DNFC_SECURE_PERIPHERAL_ENABLED")
         #deps += [
