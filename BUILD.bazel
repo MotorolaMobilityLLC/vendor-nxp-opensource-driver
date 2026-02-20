@@ -7,8 +7,14 @@ define_modules("sun", "perf")
 define_modules("canoe", "consolidate")
 define_modules("canoe", "perf")
 
+define_modules("parrot", "consolidate")
+define_modules("parrot", "perf")
+
 define_modules("lahaina", "consolidate")
 define_modules("lahaina", "perf")
 
 define_modules("art", "consolidate")
 define_modules("art", "perf")
+
+define_modules("art16k", "consolidate")
+define_modules("art16k", "perf")
